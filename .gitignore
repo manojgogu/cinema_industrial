@@ -1,0 +1,9 @@
+web/WEB-INF/classes/
+sources.txt
+.idea/
+.vscode/
+*.iml
+.settings/
+.project
+.classpath
+*.class
